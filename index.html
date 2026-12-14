@@ -187,7 +187,7 @@
     // =========================================================================
     // RAW QUESTION BANK (31 QUESTIONS ACROSS 3 BLOCKS)
     // Block 1 (Q1–Q20): 5 General Video Comprehension + 15 Hard Detail/Memory MCQs
-    // Block 2 (Q21): Downtown Miami Survival Challenge ($200.00 Digital Wallet + Desserts + Time-Killing Activities)
+    // Block 2 (Q21): Downtown Miami Survival Challenge ($200.00 Digital Wallet + Desserts + 2 Time-Killing Blocks)
     // Block 3 (Q22–Q31): 10 Anti-Lazy Food & Restaurant Sentence Rewrites (NO HINTS)
     // =========================================================================
 
@@ -504,7 +504,8 @@
     // =========================================================================
     // BLOCK 2 (Q21): DOWNTOWN MIAMI SURVIVAL CHALLENGE ($200.00 DIGITAL WALLET)
     // - Every meal includes main options + REQUIRED Dessert option
-    // - Between Breakfast and Lunch: "Killing Time in Downtown Miami" money-draining options
+    // - Between Breakfast and Lunch: "Morning Kill Time"
+    // - Between Lunch and Dinner: "Afternoon Kill Time"
     // =========================================================================
     const miamiCatalog = [
       {
@@ -523,21 +524,21 @@
         ]
       },
       {
-        stageId: 'killtime',
-        stageTitle: '2. Killing Time in Downtown Miami (Between Breakfast & Lunch)',
-        stageGuide: 'You have 3 hours to kill before lunch with no phone! Roleplay buying a ticket, renting gear, or paying to pass the time in Downtown Miami:',
+        stageId: 'killtime_am',
+        stageTitle: '2. Morning Kill Time (Between Breakfast & Lunch)',
+        stageGuide: 'You have 3 morning hours to kill before lunch with no phone! Roleplay buying a ticket, renting gear, or paying to pass the time in Downtown Miami:',
         items: [
-          { id: 'kt_1', name: 'Bayside Arcade & VR Gaming Pass (90 Mins)', price: 32.00, tag: 'Time-Killer' },
-          { id: 'kt_2', name: 'Downtown Skyviews Observation Wheel Ticket', price: 26.50, tag: 'Time-Killer' },
-          { id: 'kt_3', name: 'Biscayne Bay Sightseeing Boat Tour', price: 38.00, tag: 'Time-Killer' },
-          { id: 'kt_4', name: 'CitiBike Day Pass + Cold Sports Drink at Park', price: 18.00, tag: 'Time-Killer' },
-          { id: 'kt_5', name: 'IMAX Movie Ticket & Small Popcorn', price: 24.50, tag: 'Time-Killer' },
-          { id: 'kt_6', name: 'Street Soccer Freestyle Arena Entry + Souvenir Ball', price: 29.00, tag: 'Time-Killer' }
+          { id: 'kt_am_1', name: 'Bayside Arcade & VR Gaming Pass (90 Mins)', price: 32.00, tag: 'AM Time-Killer' },
+          { id: 'kt_am_2', name: 'Downtown Skyviews Observation Wheel Ticket', price: 26.50, tag: 'AM Time-Killer' },
+          { id: 'kt_am_3', name: 'Biscayne Bay Sightseeing Boat Tour', price: 38.00, tag: 'AM Time-Killer' },
+          { id: 'kt_am_4', name: 'CitiBike Day Pass + Cold Sports Drink at Park', price: 18.00, tag: 'AM Time-Killer' },
+          { id: 'kt_am_5', name: 'IMAX Movie Ticket & Small Popcorn', price: 24.50, tag: 'AM Time-Killer' },
+          { id: 'kt_am_6', name: 'Street Soccer Freestyle Arena Entry + Souvenir Ball', price: 29.00, tag: 'AM Time-Killer' }
         ]
       },
       {
         stageId: 'lunch',
-        stageTitle: '3. Lunch + Afternoon Dessert (Afternoon — Energy & Hydration)',
+        stageTitle: '3. Lunch + Afternoon Dessert (Midday — Energy & Hydration)',
         stageGuide: 'Roleplay ordering your lunch combo AND a mandatory afternoon dessert aloud with your teacher before clicking!',
         items: [
           { id: 'ln_1', name: 'Grilled Chicken Rice Bowl, Black Beans & Lemonade', price: 19.50, tag: 'Lunch Meal' },
@@ -551,8 +552,21 @@
         ]
       },
       {
+        stageId: 'killtime_pm',
+        stageTitle: '4. Afternoon Kill Time (Between Lunch & Dinner)',
+        stageGuide: 'You still have 4 afternoon hours before dinner! Roleplay paying for an afternoon activity, museum, beach shuttle, or hangout in Miami:',
+        items: [
+          { id: 'kt_pm_1', name: 'Frost Science Museum & Planetarium Ticket', price: 29.95, tag: 'PM Time-Killer' },
+          { id: 'kt_pm_2', name: 'Electric Scooter 2-Hour Rental + Gatorade', price: 22.00, tag: 'PM Time-Killer' },
+          { id: 'kt_pm_3', name: 'South Beach Trolley + Beach Chair Rental', price: 25.00, tag: 'PM Time-Killer' },
+          { id: 'kt_pm_4', name: 'Brickell City Centre Bowling & Shoe Rental (1 Hour)', price: 27.50, tag: 'PM Time-Killer' },
+          { id: 'kt_pm_5', name: 'Outdoor Mini-Golf Course + Iced Lemonade', price: 19.00, tag: 'PM Time-Killer' },
+          { id: 'kt_pm_6', name: 'Pérez Art Museum Admission + Locker Rental', price: 16.00, tag: 'PM Time-Killer' }
+        ]
+      },
+      {
         stageId: 'dinner',
-        stageTitle: '4. Dinner + Evening Dessert (Evening — Before Heading Back to Camp)',
+        stageTitle: '5. Dinner + Evening Dessert (Evening — Before Heading Back to Camp)',
         stageGuide: 'Roleplay ordering your dinner AND a mandatory evening dessert aloud, plus asking for directions to the bus stop or taxi stand!',
         items: [
           { id: 'dn_1', name: 'Sit-Down Steakhouse Dinner + Drink + 18% Tip', price: 48.00, tag: 'Dinner Meal' },
@@ -567,7 +581,7 @@
       },
       {
         stageId: 'transport',
-        stageTitle: '5. Getting Back to the Camp (No Cell Phone / No Uber!)',
+        stageTitle: '6. Getting Back to the Camp (No Cell Phone / No Uber!)',
         stageGuide: 'Roleplay asking a local, bus driver, or cab driver for help getting back to the Soccer Camp without a cell phone:',
         items: [
           { id: 'tr_1', name: 'Miami-Dade Metrobus Exact Cash Fare (2 Transfers)', price: 4.50, tag: 'Budget Transit' },
@@ -578,7 +592,7 @@
       }
     ];
 
-    // Fast lookup map for Miami items by ID (avoids inline string escaping bugs)
+    // Fast lookup map for Miami items by ID
     const miamiItemLookup = {};
     miamiCatalog.forEach(stage => {
       (stage.items || []).forEach(it => {
@@ -593,7 +607,7 @@
       block: 2,
       type: 'miami_wallet',
       category: 'Block 2 • Interactive Spoken Roleplay & Budget Challenge',
-      prompt: "You got separated from your soccer camp group in Downtown Miami with $200.00 cash in your pocket and NO cell phone (no Uber, no Google Maps). To survive the full day, you MUST roleplay and buy: (1) Breakfast + Dessert, (2) a Time-Killing Activity between breakfast and lunch, (3) Lunch + Dessert, (4) Dinner + Dessert, and (5) Return Transit to Camp—all without running out of cash!"
+      prompt: "You got separated from your soccer camp group in Downtown Miami with $200.00 cash in your pocket and NO cell phone (no Uber, no Google Maps). To survive the full day, you MUST roleplay and buy: (1) Breakfast + Dessert, (2) Morning Kill Time (between breakfast and lunch), (3) Lunch + Dessert, (4) Afternoon Kill Time (between lunch and dinner), (5) Dinner + Dessert, and (6) Return Transit to Camp—all without running out of cash!"
     };
 
     // =========================================================================
@@ -847,7 +861,7 @@
               <span class="text-[10px] font-extrabold uppercase text-amber-400">Block 2 • Question 21</span>
               <h3 class="text-sm font-bold text-white mt-0.5">Downtown Miami ($200 Wallet)</h3>
               <p class="text-xs text-slate-300 mt-1 leading-relaxed">
-                Lost from your group with <strong>$200.00 cash</strong> and no phone! Roleplay ordering <strong>3 meals + 3 desserts</strong>, a <strong>time-killing activity</strong> before lunch, and <strong>return transit to camp</strong>.
+                Lost from your group with <strong>$200.00 cash</strong> and no phone! Roleplay ordering <strong>3 meals + 3 desserts</strong>, <strong>2 time-killing activities</strong> (AM &amp; PM), and <strong>return transit to camp</strong>.
               </p>
             </div>
 
@@ -964,9 +978,10 @@
 
       const hasBreakfast = miamiExpenses.some(it => it.stageId === 'breakfast' && it.itemType === 'main');
       const hasBreakfastDessert = miamiExpenses.some(it => it.stageId === 'breakfast' && it.itemType === 'dessert');
-      const hasKillTime = miamiExpenses.some(it => it.stageId === 'killtime');
+      const hasKillTimeAM = miamiExpenses.some(it => it.stageId === 'killtime_am');
       const hasLunch = miamiExpenses.some(it => it.stageId === 'lunch' && it.itemType === 'main');
       const hasLunchDessert = miamiExpenses.some(it => it.stageId === 'lunch' && it.itemType === 'dessert');
+      const hasKillTimePM = miamiExpenses.some(it => it.stageId === 'killtime_pm');
       const hasDinner = miamiExpenses.some(it => it.stageId === 'dinner' && it.itemType === 'main');
       const hasDinnerDessert = miamiExpenses.some(it => it.stageId === 'dinner' && it.itemType === 'dessert');
       const hasTransport = miamiExpenses.some(it => it.stageId === 'transport');
@@ -974,15 +989,16 @@
       const completedCount = [
         hasBreakfast,
         hasBreakfastDessert,
-        hasKillTime,
+        hasKillTimeAM,
         hasLunch,
         hasLunchDessert,
+        hasKillTimePM,
         hasDinner,
         hasDinnerDessert,
         hasTransport
       ].filter(Boolean).length;
 
-      const allMilestonesMet = completedCount === 8;
+      const allMilestonesMet = completedCount === 9;
       const withinBudget = remaining >= 0;
 
       return {
@@ -990,9 +1006,10 @@
         remaining,
         hasBreakfast,
         hasBreakfastDessert,
-        hasKillTime,
+        hasKillTimeAM,
         hasLunch,
         hasLunchDessert,
+        hasKillTimePM,
         hasDinner,
         hasDinnerDessert,
         hasTransport,
@@ -1009,7 +1026,7 @@
       } else if (q.type === 'miami_wallet') {
         const m = getMiamiBudgetMetrics();
         if (m.allMilestonesMet && m.withinBudget) return 1;
-        let parts = (m.completedCount / 8) * 0.8;
+        let parts = (m.completedCount / 9) * 0.8;
         if (m.withinBudget && miamiExpenses.length > 0) parts += 0.2;
         return Math.min(0.95, Number(parts.toFixed(2)));
       } else if (q.type === 'rewrite') {
@@ -1110,9 +1127,10 @@
         const milestonePills = [
           { label: 'Breakfast', done: m.hasBreakfast },
           { label: 'AM Dessert', done: m.hasBreakfastDessert },
-          { label: 'Kill Time', done: m.hasKillTime },
+          { label: 'AM Kill Time', done: m.hasKillTimeAM },
           { label: 'Lunch', done: m.hasLunch },
           { label: 'PM Dessert', done: m.hasLunchDessert },
+          { label: 'PM Kill Time', done: m.hasKillTimePM },
           { label: 'Dinner', done: m.hasDinner },
           { label: 'Night Dessert', done: m.hasDinnerDessert },
           { label: 'Return Transit', done: m.hasTransport }
@@ -1137,9 +1155,9 @@
                 </div>
               </div>
 
-              <!-- 8-Milestone Checklist Pills -->
+              <!-- 9-Milestone Checklist Pills -->
               <div class="flex flex-col gap-1.5 pt-2.5 pb-2 border-b border-slate-800 text-[11px]">
-                <span class="font-bold text-slate-300">Required Day Milestones (${m.completedCount}/8 Complete):</span>
+                <span class="font-bold text-slate-300">Required Day Milestones (${m.completedCount}/9 Complete):</span>
                 <div class="flex flex-wrap gap-1.5">
                   ${milestonePills.map(p => `
                     <span class="px-2 py-0.5 rounded-full font-bold border ${p.done ? 'bg-emerald-900/80 text-emerald-300 border-emerald-500' : 'bg-slate-800 text-slate-400 border-slate-600'}">
@@ -1182,7 +1200,7 @@
               </div>
             </div>
 
-            <!-- 5-STAGE CLICKABLE PRICED MENU, DESSERTS, TIME-KILLERS & TRANSIT BOARD -->
+            <!-- 6-STAGE CLICKABLE PRICED MENU, DESSERTS, 2 TIME-KILLERS & TRANSIT BOARD -->
             <div class="space-y-3">
               ${miamiCatalog.map(stage => `
                 <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-3">
@@ -1325,13 +1343,13 @@
           const m = getMiamiBudgetMetrics();
           feedbackHeader = isFullHit
             ? `Survival Challenge Complete! Remaining Cash: $${m.remaining.toFixed(2)}`
-            : `Survival Challenge Status (${m.completedCount}/8 Milestones)`;
+            : `Survival Challenge Status (${m.completedCount}/9 Milestones)`;
           extraDetails = `
             <strong>Day Summary:</strong> Total Spent: <strong>$${m.totalSpent.toFixed(2)}</strong> | Remaining Balance: <strong>$${m.remaining.toFixed(2)}</strong>.<br>
-            • Breakfast: ${m.hasBreakfast ? '✅' : '❌'} | AM Dessert: ${m.hasBreakfastDessert ? '✅' : '❌'} | Kill Time: ${m.hasKillTime ? '✅' : '❌'}<br>
-            • Lunch: ${m.hasLunch ? '✅' : '❌'} | PM Dessert: ${m.hasLunchDessert ? '✅' : '❌'}<br>
+            • Breakfast: ${m.hasBreakfast ? '✅' : '❌'} | AM Dessert: ${m.hasBreakfastDessert ? '✅' : '❌'} | AM Kill Time: ${m.hasKillTimeAM ? '✅' : '❌'}<br>
+            • Lunch: ${m.hasLunch ? '✅' : '❌'} | PM Dessert: ${m.hasLunchDessert ? '✅' : '❌'} | PM Kill Time: ${m.hasKillTimePM ? '✅' : '❌'}<br>
             • Dinner: ${m.hasDinner ? '✅' : '❌'} | Night Dessert: ${m.hasDinnerDessert ? '✅' : '❌'} | Return Transit: ${m.hasTransport ? '✅' : '❌'}<br><br>
-            <strong>Teacher VAR Check:</strong> Did the student roleplay every single purchase and dessert politely using modals (<em>"Could I please get..."</em>, <em>"May I have..."</em>) without falling back on <em>"Give me..."</em> or <em>"I want..."</em>?
+            <strong>Teacher VAR Check:</strong> Did the student roleplay every single purchase, dessert, and time-killing activity politely using modals (<em>"Could I please get..."</em>, <em>"May I have..."</em>) without falling back on <em>"Give me..."</em> or <em>"I want..."</em>?
           `;
         } else if (q.type === 'rewrite') {
           feedbackHeader = isFullHit ? 'Natural & Accurate Rewrite!' : 'Compare With Suggested Natural Version:';
@@ -1510,7 +1528,7 @@
             </div>
             <div class="bg-slate-800/80 border border-slate-700 p-3 rounded-xl">
               <span class="text-[10px] font-extrabold uppercase text-amber-400">Block 2 (Q21)</span>
-              <p class="text-xs text-slate-200 mt-1">Downtown Miami Survival: Spent <strong>$${m.totalSpent.toFixed(2)}</strong> / Left <strong>$${m.remaining.toFixed(2)}</strong> (${m.completedCount}/8 milestones)</p>
+              <p class="text-xs text-slate-200 mt-1">Downtown Miami Survival: Spent <strong>$${m.totalSpent.toFixed(2)}</strong> / Left <strong>$${m.remaining.toFixed(2)}</strong> (${m.completedCount}/9 milestones)</p>
             </div>
             <div class="bg-slate-800/80 border border-slate-700 p-3 rounded-xl">
               <span class="text-[10px] font-extrabold uppercase text-emerald-400">Block 3 (Q22–Q31)</span>
